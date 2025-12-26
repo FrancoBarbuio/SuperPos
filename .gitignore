@@ -1,0 +1,23 @@
+# --- C# & Visual Studio ---
+.vs/
+bin/
+obj/
+*.user
+*.suo
+[Dd]ebug/
+[Rr]elease/
+*.exe
+*.dll
+*.pdb
+
+# --- Web / React ---
+node_modules/
+dist/
+build/
+.env
+.DS_Store
+
+# --- Archivos de publicación ---
+publish/
+wwwroot/index.html
+wwwroot/assets/
